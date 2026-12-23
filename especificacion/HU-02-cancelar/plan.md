@@ -1,11 +1,14 @@
-# Plan técnico · HU-02
+# Plan técnico · HU-02 Cancelar reserva
 
-## Decisiones
+## Método principal
 
-- Método nuevo en `ServicioReservas`: [COMPLETAR: firma del método, por ejemplo `public void nombre(tipo param, ...)`]
-- Cómo se obtiene la hora actual (ver principio 6 de la constitución): [COMPLETAR]
-- Qué excepción se lanza en cada criterio de rechazo (CA-07, CA-08, CA-09): [COMPLETAR]
+En `ServicioReservas` (las reglas de negocio viven ahí y la hora actual se recibe por parámetro):
 
-## Pruebas
+- `cancelar(int idReserva, String estudiante, LocalDateTime ahora)`
 
-- Archivo de pruebas: [COMPLETAR: ruta del archivo]
+## Excepciones por rechazo (por confirmar en Misión 2/3)
+
+- `CA-06`: sin excepción; marca la reserva como cancelada y libera el horario.
+- `CA-07`: `IllegalStateException` o `IllegalArgumentException` (confirmar con la docente y alinear con `HU-01`).
+- `CA-08`: `SecurityException` o `IllegalArgumentException` (confirmar con la docente).
+- `CA-09`: `IllegalArgumentException` o `NoSuchElementException` (confirmar con la docente).
