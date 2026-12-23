@@ -1,11 +1,17 @@
-# Plan técnico · HU-02
+# HU-02 · Cancelar una reserva
 
-## Decisiones
+**Como** [COMPLETAR: quién] **quiero** [COMPLETAR: qué] **para** [COMPLETAR: para qué].
 
-- Método nuevo en `ServicioReservas`: [COMPLETAR: firma del método, por ejemplo `public void nombre(tipo param, ...)`]
-- Cómo se obtiene la hora actual (ver principio 6 de la constitución): [COMPLETAR]
-- Qué excepción se lanza en cada criterio de rechazo (CA-07, CA-08, CA-09): [COMPLETAR]
+## Criterios de aceptación
 
-## Pruebas
+- **CA-06 · Cancelación a tiempo.** Dado [COMPLETAR], cuando [COMPLETAR], entonces [COMPLETAR].
+  [NECESITA ACLARACIÓN: ¿con cuánta anticipación mínima se puede cancelar una reserva?]
+  [NECESITA ACLARACIÓN: después de cancelar, ¿qué pasa con el laboratorio y con el límite de reservas del estudiante?]
+- **CA-07 · Cancelación tardía.** Dado [COMPLETAR], cuando [COMPLETAR], entonces el sistema rechaza la cancelación con el mensaje «[COMPLETAR]».
+- **CA-08 · Reserva de otra persona.** Dado [COMPLETAR], cuando [COMPLETAR], entonces [COMPLETAR].
+  [NECESITA ACLARACIÓN: ¿puede un estudiante cancelar la reserva de otro? ¿Qué mensaje se muestra?]
+- **CA-09 · Reserva inexistente.** Dado [COMPLETAR], cuando [COMPLETAR], entonces el sistema rechaza la cancelación con el mensaje «[COMPLETAR]».
 
-- Archivo de pruebas: [COMPLETAR: ruta del archivo]
+## Fuera de alcance
+
+- [COMPLETAR: algo que esta historia NO incluye]
